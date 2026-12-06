@@ -1,8 +1,8 @@
 # Phase 3
 **Course:** CSC6302 – Database Principles  
-**Project version:** v1.0.0.0  
+**Project version:** v1.1.1 
 **Author:** Paullenne Matthews
-Version: **1.1.1**
+
 
 ## Project structure
 
