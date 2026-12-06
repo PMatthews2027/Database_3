@@ -29,7 +29,7 @@ Module6_SkiResort_Package/
 
 ## Visual report exports
 
-# Requirements:
+**Requirements:**
 - A stakeholder-facing report of all-inclusive pass and ticket sales, visually presented and exported in a format that can be uploaded to PowerPoint.
 - A customer-facing daily snow report showing currently open trails, exported in a visual format.
 
