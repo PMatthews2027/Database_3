@@ -2,14 +2,8 @@
 Paullenne Matthews 
 CSC6302
 December 4, 2026
+
 Data Access Layer for the Ski Resort application.
-
-This class is the only layer that communicates with MySQL.
-Install the connector with: python -m pip install mysql-connector-python
-
-IMPORTANT:
-Replace the placeholder stored-procedure names and parameter lists with the
-exact names/signatures from Programming Assignment 05 and your MySQL database.
 """
 
 from typing import Any, Iterable, Optional
